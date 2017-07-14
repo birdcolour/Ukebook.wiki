@@ -3,9 +3,9 @@ Welcome to the Ukebook wiki!
 # Ukebook
 A project to make writing, compiling, editing and distributing ukulele songbooks to groups of people much easier.
 
-Feature wishlist:
+## Feature wishlist:
 
-# Website:
+### Website:
 Searchable, taggable songsheet database with collaborative editing
 
 Songbook compiler:
@@ -29,7 +29,7 @@ Users - recieve leader notifcations on app
       - submit proposed changes to songs for moderation
 
 
-# Mobile App:
+### Mobile App:
 Mobile songsheet viewer with leader/user interactivity
 
 View songsheets (obviously)
